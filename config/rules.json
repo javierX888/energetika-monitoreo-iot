@@ -1,0 +1,23 @@
+{
+  "reglas": [
+    {
+      "nombre": "temperatura_alta_sostenida",
+      "tipo": "umbral_sostenido",
+      "descripcion": "Temperatura sobre 8°C durante más de 30 minutos continuos",
+      "parametros": {
+        "campo": "temperatura_c",
+        "operador": ">",
+        "umbral": 8.0,
+        "duracion_min": 30
+      }
+    },
+    {
+      "nombre": "equipo_sin_reporte",
+      "tipo": "brecha_reporte",
+      "descripcion": "Diferencia entre lecturas consecutivas del mismo equipo mayor a 15 minutos",
+      "parametros": {
+        "brecha_max_min": 15
+      }
+    }
+  ]
+}
